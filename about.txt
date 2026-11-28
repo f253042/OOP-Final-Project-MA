@@ -1,0 +1,13 @@
+THE LOCKER HEIST
+A single-player detective mystery game developed for CL1004 Object Oriented Programming.
+
+Scenario:
+During a party at a wealthy business owner's cottage, a valuable locker hidden behind a bookshelf in the study room was stolen. The detective must search seven locations and interview eight people. Each clue provides a letter and a position. The two completed words reveal the culprit's role and nationality.
+
+Project Team:
+M.Mujeeb(25F-3031)
+Ameer Hamza(25F-3042)
+
+Course: CL1004 - Object Oriented Programming
+Semester: Fall 2026
+Campus: FAST Faisalabad-Chiniot Campus
