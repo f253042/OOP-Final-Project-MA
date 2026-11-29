@@ -1,0 +1,16 @@
+THE LOCKER HEIST - GAME RULES
+Max_Turns 25
+Starting_Credibility 100
+Wrong_Turn_Penalty 5
+Wrong_Word_Penalty 10
+
+Win Condition = Accuse Correct Culprit
+Lose Condition = Credibility is zero or turns are exhausted.
+Viewing the Scrabble board does not consume a turn.
+Wrong actions reduce credibility by 5. Wrong words reduce credibility by 10.
+Interview thresholds:
+Business Owner = 80
+Partner 1 and Partner 2 = 50
+PA = 35
+Owner's Child = 75
+Cook, Guard, Servant = no minimum threshold
