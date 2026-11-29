@@ -1,0 +1,8 @@
+| Detective | Result | Credibility | Turns_Left | Culprit | Date |
+aq | WIN | 100 | 7 | Servant | 26-11-26
+haseeb | WIN | 95 | 6 | PA | 27-11-26
+0 | WIN | 100 | 6 | Cook | 28-11-26
+umar | WIN | 100 | 5 | PA | 28-11-26
+am | WIN | 100 | 7 | Guard | 29-11-26
+we | WIN | 100 | 6 | Guard | 29-11-26
+Ameer | WIN | 100 | 4 | Partner_1 | 29-11-26
